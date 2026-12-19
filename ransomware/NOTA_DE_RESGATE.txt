@@ -1,0 +1,29 @@
+========================================
+       SIMULAÇÃO EDUCACIONAL
+          RANSOMWARE - DIO
+========================================
+
+ATENÇÃO: ESTA É UMA SIMULAÇÃO ACADÊMICA.
+
+Um arquivo de teste foi criptografado durante
+a execução do laboratório educacional.
+
+Nenhum arquivo externo ao diretório de testes
+foi afetado.
+
+OBJETIVO:
+Demonstrar os conceitos de criptografia
+simétrica e recuperação de arquivos.
+
+RECUPERAÇÃO:
+A restauração pode ser realizada utilizando
+o script descriptografar.py e a chave gerada
+durante o processo de criptografia.
+
+IMPORTANTE:
+Este projeto não realiza extorsão, não solicita
+pagamentos e não interfere em arquivos reais
+fora do ambiente controlado.
+
+Projeto educacional desenvolvido em Python.
+DIO - Desafio Ransomware e Keylogger

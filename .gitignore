@@ -1,0 +1,19 @@
+
+# Ambiente virtual Python
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Chave e arquivos gerados pelo laboratório
+ransomware/arquivos_teste/chave.key
+ransomware/arquivos_teste/documento_teste.txt.fernet
+ransomware/arquivos_teste/documento_recuperado.txt
+
+# Registros locais da demonstração
+keylogger/registros/captura.txt
+
+# Arquivos de configuração com informações sensíveis
+.env
+.env.*
