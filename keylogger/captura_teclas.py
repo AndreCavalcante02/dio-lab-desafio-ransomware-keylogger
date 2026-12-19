@@ -52,6 +52,8 @@ def salvar_registro():
         )
         return
 
+    ARQUIVO_REGISTRO.parent.mkdir(parents=True, exist_ok=True)
+
     with ARQUIVO_REGISTRO.open("a", encoding="utf-8") as arquivo:
         arquivo.write(texto + "\n")
 
